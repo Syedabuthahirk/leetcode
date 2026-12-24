@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/Syedabuthahirk/leetcode/tree/master/0008-string-to-integer-atoi) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Syedabuthahirk/leetcode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 ## Greedy
 |  |
